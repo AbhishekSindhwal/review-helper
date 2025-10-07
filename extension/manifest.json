@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Review Summarizer",
+  "version": "1.0",
+  "description": "Summarizes Amazon product reviews using AI",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.amazon.in/*", "https://www.amazon.com/*", "http://localhost:5000/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon.png"
+    }
+  }
+}
