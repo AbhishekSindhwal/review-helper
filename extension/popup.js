@@ -51,5 +51,5 @@ document.getElementById("summarizeBtn").addEventListener("click", async () => {
         }
       }
     );
-  });
+  }); 
 });
